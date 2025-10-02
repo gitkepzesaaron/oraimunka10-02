@@ -1,0 +1,54 @@
+/*Minden elem*/
+*{  
+    color: white;
+}   
+
+body {
+    background-image: url(kepek/hatterem1.jpg);
+    /*color: white;*/
+}
+
+p{  
+    /*vízszintes szöveg igazítása, szöveg sorkizárt igazítás*/
+    text-align: justify;
+}
+
+#fotartalom{
+    /* háttér szín*/    
+    background-color: #2f4f4e;
+    /*szélesség*/
+    width: 600px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 15px;
+}
+img{    
+    border: white 2px solid;
+    padding: 2px;
+    margin: 5px;
+    
+}
+
+/*id -> #*/
+#bal img{   
+    float: left;
+}
+/* class -> .*/
+.jobb img{  
+    float: right;
+}
+#bal, .jobb{    
+    /*
+    border: gray 2px dotted;
+    border-color: gray;
+    border-width: 2px;
+    border-style: dotted;
+    */
+    border-bottom: gray 2px dotted;
+}
+
+
+#bal, .jobb, h3{    
+clear: both;
+}
